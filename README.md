@@ -4,7 +4,7 @@
 
 ## 安裝與使用
 
-1. 在 VS Code 的擴充功能頁面選擇 `…` → `從 VSIX 安裝`，再選擇 `step-cad-viewer-0.2.0.vsix`。
+1. 在 VS Code 的擴充功能頁面選擇 `…` → `從 VSIX 安裝`，再選擇 `step-cad-viewer-<版本>.vsix`。
 2. 在檔案總管開啟 `.step` 或 `.stp`。如果 VS Code 已為檔案指定其他編輯器，右鍵選擇 `Open With…` → `STEP CAD Viewer`。
 
 需要 VS Code 1.90 以上及 WebGL 2。使用 Remote SSH 時，請在開啟 CAD 檔的遠端環境安裝此擴充功能。
@@ -33,4 +33,4 @@ npm run build
 npm run package
 ```
 
-在 VS Code 將 `step-viewer-vscode` 開為資料夾，按 `F5` 可啟動擴充功能開發主機，並在父專案試開 `cad/HP.stp` 或 `cad/Stiffener_cut.step`。打包產物 `step-cad-viewer-0.2.0.vsix` 會出現在擴充功能目錄。
+在 VS Code 將 `step-viewer-vscode` 開為資料夾，按 `F5` 可啟動擴充功能開發主機，並在父專案試開 `cad/HP.stp` 或 `cad/Stiffener_cut.step`。打包產物 `step-cad-viewer-<版本>.vsix` 會出現在擴充功能目錄。
