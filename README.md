@@ -25,7 +25,7 @@
 
 ## 開發與打包
 
-在 `step-viewer-vscode` 目錄執行，開發工具需 Node.js 22 以上。
+在專案根目錄執行，開發工具需 Node.js 22 以上。
 
 ```bash
 npm ci
@@ -33,4 +33,4 @@ npm run build
 npm run package
 ```
 
-在 VS Code 將 `step-viewer-vscode` 開為資料夾，按 `F5` 可啟動擴充功能開發主機，並在父專案試開 `cad/HP.stp` 或 `cad/Stiffener_cut.step`。打包產物 `step-cad-viewer-<版本>.vsix` 會出現在擴充功能目錄。
+在 VS Code 將專案根目錄開為資料夾，按 `F5` 可啟動擴充功能開發主機，再於其中開啟任一 `.step` 或 `.stp` 檔試用。打包產物 `step-cad-viewer-<版本>.vsix` 會出現在擴充功能目錄。
