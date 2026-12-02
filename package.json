@@ -1,0 +1,40 @@
+{
+  "name": "step-cad-viewer",
+  "displayName": "STEP CAD Viewer",
+  "description": "在 VS Code 中預覽 STEP 與 STP CAD 模型。",
+  "version": "0.2.0",
+  "publisher": "seanchien",
+  "private": true,
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": ["Visualization"],
+  "icon": "assets/icon.png",
+  "keywords": ["step", "stp", "cad", "3d"],
+  "main": "./src/extension.cjs",
+  "extensionKind": ["workspace"],
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "stepCadViewer.preview",
+        "displayName": "STEP CAD Viewer",
+        "selector": [
+          { "filenamePattern": "*.[sS][tT][eE][pP]" },
+          { "filenamePattern": "*.[sS][tT][pP]" }
+        ],
+        "priority": "default"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "package": "vsce package --no-dependencies --allow-missing-repository --skip-license",
+    "vscode:prepublish": "npm run build"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "3.7.1",
+    "esbuild": "0.25.12",
+    "occt-import-js": "0.0.23",
+    "three": "0.180.0"
+  }
+}

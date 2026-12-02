@@ -1,0 +1,6 @@
+**
+!package.json
+!README.md
+!assets/icon.png
+!src/extension.cjs
+!dist/**
